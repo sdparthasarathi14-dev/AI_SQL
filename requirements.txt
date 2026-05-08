@@ -1,0 +1,12 @@
+streamlit==1.31.0
+pandas==2.2.0
+numpy==1.26.4
+plotly==5.18.0
+matplotlib==3.8.2
+langchain==0.1.5
+langchain-groq==0.0.1
+sqlalchemy==2.0.25
+streamlit-authenticator==0.3.1
+python-dotenv==1.0.1
+fpdf==1.7.2
+openpyxl==3.1.2

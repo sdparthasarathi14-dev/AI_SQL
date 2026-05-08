@@ -1,0 +1,18 @@
+# Environments
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Data & Databases
+database/*.db
+data/
+reports/
+charts/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
